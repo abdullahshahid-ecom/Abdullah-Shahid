@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Abdullah Shahid Portfolio</title>
+  <style>
+    :root{--bg:#f7f7fb;--card:#fff;--accent:#6b21a8;--text:#0f172a}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+    .wrap{max-width:900px;margin:28px auto;padding:16px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:12px}
+    .head{display:flex;gap:14px;align-items:center}
+    .avatar{width:84px;height:84px;border-radius:12px;object-fit:cover;background:#ddd}
+    h1{margin:0;font-size:1.4rem}
+    .lead{margin:.3rem 0;color:#374151}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+    .skill{padding:6px 10px;border-radius:999px;background:#eef2ff;color:var(--accent);font-size:0.85rem}
+    .projects{display:grid;gap:10px}
+    @media(min-width:640px){.projects{grid-template-columns:1fr 1fr}}
+    .project{padding:10px;border-radius:8px;border:1px solid #efefef;background:linear-gradient(180deg,#fff,#fcfcff)}
+    a{color:var(--accent);text-decoration:none}
+    .footer{font-size:0.95rem;color:#6b7280;margin-top:8px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card head">
+      <img class="avatar" src="avatar.jpg" alt="Your photo (replace avatar.jpg)">
+      <div>
+        <h1><!--NAME-->Your Name</h1>
+        <p class="lead"><strong><!--ROLE-->Role:</strong> Amazon FBA Specialist · Open to work</p>
+        <div class="skills">
+          <span class="skill">Private Label</span>
+          <span class="skill">Listing Optimization</span>
+          <span class="skill">Product Research</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>About</h2>
+      <p><!--ABOUT-->Write one short sentence describing what you do and the results you bring.</p>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Project Title 1</h3>
+          <p>Short blurb. <a href="#" target="_blank">See case</a></p>
+        </div>
+        <div class="project">
+          <h3>Project Title 2</h3>
+          <p>Short blurb. <a href="#" target="_blank">See case</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:you@example.com">you@example.com</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/yourprofile" target="_blank">linkedin.com/in/yourprofile</a></p>
+    </section>
+
+    <p class="footer">Made with ❤️ — replace text & images, then upload to GitHub.</p>
+  </div>
+</body>
+</html>
